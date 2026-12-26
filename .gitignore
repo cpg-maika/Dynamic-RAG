@@ -2,3 +2,15 @@
 __pycache__/
 *.pyc
 .env
+
+# Python tooling
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Frontend
+node_modules/
+dist/
+
+# Uploaded files (user data, never committed)
+backend/storage/

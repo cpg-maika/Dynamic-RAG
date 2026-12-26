@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+/* Project colors. Change them here and every bg-brand / text-brand class follows. */
+@theme {
+  --color-brand: #0f766e;
+  --color-brand-soft: #ccfbf1;
+}
